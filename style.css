@@ -1,0 +1,164 @@
+/* GLOBAL */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    color: #222;
+}
+
+/* HERO SECTION */
+.hero-section {
+    padding: 80px 20px;
+}
+
+.hero-card {
+    max-width: 720px;
+    padding: 50px;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.profile-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 5px solid #c33764;
+}
+
+/* TEXT */
+.subtitle {
+    color: #666;
+    font-weight: 500;
+}
+
+.description {
+    margin-top: 10px;
+    font-size: 1rem;
+}
+
+/* CONTENT SECTIONS */
+.content-section {
+    padding-bottom: 60px;
+}
+
+.glass-card {
+    background: rgba(255,255,255,0.95);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.section-title {
+    color: #1d2671;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+/* TABLE */
+table thead {
+    background-color: #1d2671;
+    color: white;
+}
+
+/* SKILLS */
+.skill-box {
+    padding: 15px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    color: white;
+    font-weight: 500;
+    transition: transform 0.3s ease;
+}
+
+.skill-box:hover {
+    transform: translateY(-6px);
+}
+
+/* FOOTER */
+.footer {
+    padding: 20px;
+    color: #eee;
+}
+/* GLOBAL */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    color: #222;
+}
+
+/* HERO SECTION */
+.hero-section {
+    padding: 80px 20px;
+}
+
+.hero-card {
+    max-width: 720px;
+    padding: 50px;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.profile-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 5px solid #c33764;
+}
+
+/* TEXT */
+.subtitle {
+    color: #666;
+    font-weight: 500;
+}
+
+.description {
+    margin-top: 10px;
+    font-size: 1rem;
+}
+
+/* CONTENT SECTIONS */
+.content-section {
+    padding-bottom: 60px;
+}
+
+.glass-card {
+    background: rgba(255,255,255,0.95);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.section-title {
+    color: #1d2671;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+/* TABLE */
+table thead {
+    background-color: #1d2671;
+    color: white;
+}
+
+/* SKILLS */
+.skill-box {
+    padding: 15px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    color: white;
+    font-weight: 500;
+    transition: transform 0.3s ease;
+}
+
+.skill-box:hover {
+    transform: translateY(-6px);
+}
+
+/* FOOTER */
+.footer {
+    padding: 20px;
+    color: #eee;
+}
